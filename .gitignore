@@ -1,0 +1,26 @@
+# Tokens OAuth — nunca commitear
+oauth_tokens.json
+
+# Datos procesados del CRM
+analisis/
+*.log
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Secrets personales
+CLAUDE.local.md
+.env
